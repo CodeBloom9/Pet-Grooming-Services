@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golden Paws Boutique | Luxury Dog Grooming</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Montserrat:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <style>
+        .font-cursive { font-family: 'Pinyon Script', cursive; }
+        body { font-family: 'Montserrat', sans-serif; }
+        /* Smooth transition for the mobile menu */
+        #mobile-menu {
+            transition: all 0.3s ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-black">
+
+    <nav class="fixed w-full z-50 px-4 md:px-10 py-4 md:py-6">
+        <div class="max-w-7xl mx-auto flex items-center justify-between">
+            
+            <div class="flex-shrink-0 z-50">
+                <a href="#" class="font-cursive text-3xl md:text-5xl text-[#D4AF37] drop-shadow-lg">Golden Paws</a>
+            </div>
+
+            <div class="hidden md:flex items-center bg-black/40 backdrop-blur-xl px-10 py-4 rounded-full border border-[#D4AF37]/20 shadow-2xl">
+                <div class="flex space-x-12">
+                    <a href="index.html" class="text-white hover:text-[#D4AF37] transition-all font-bold tracking-widest text-[10px] uppercase">Home</a>
+                    <a href="about.html" class="text-white hover:text-[#D4AF37] transition-all font-bold tracking-widest text-[10px] uppercase">About</a>
+                    <a href="services.html" class="text-white hover:text-[#D4AF37] transition-all font-bold tracking-widest text-[10px] uppercase">Services</a>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-4 z-50">
+                <a href="contacts.html" class="hidden sm:block bg-[#F4CF6D] hover:bg-white text-black font-black px-5 md:px-8 py-2 md:py-3 rounded-full text-[10px] uppercase tracking-widest transition-all duration-300 shadow-lg active:scale-95">
+                    Contact Us
+                </a>
+                
+                <button id="menu-btn" class="md:hidden text-[#D4AF37] focus:outline-none p-2">
+                    <svg id="menu-icon" xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden absolute top-0 left-0 w-full bg-black/fb backdrop-blur-2xl border-b border-[#D4AF37]/20 pt-24 pb-10 px-6 shadow-2xl">
+            <div class="flex flex-col space-y-6 text-center">
+                <a href="index.html" class="mobile-link text-[#D4AF37] text-xl font-bold uppercase tracking-widest">Home</a>
+                <a href="about.html" class="mobile-link text-white text-xl font-bold uppercase tracking-widest">About</a>
+                <a href="services.html" class="mobile-link text-white text-xl font-bold uppercase tracking-widest">Services</a>
+                <a href="contacts.html" class="inline-block bg-[#F4CF6D] text-black font-black py-4 rounded-xl uppercase tracking-widest text-sm">Contact Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!--Hero Section-->
+    <section class="relative w-full h-[50vh] flex items-center justify-center overflow-hidden">
+    <div class="absolute inset-0">
+        <img src="https://images.unsplash.com/photo-1537151608828-ea2b11777ee8?auto=format&fit=crop&q=80&w=2000" class="w-full h-full object-cover">
+        <div class="absolute inset-0 bg-gradient-to-b from-black/90 via-black/40 to-black/90"></div>
+    </div>
+
+    <div class="relative z-10 text-center px-6">
+        <h1 class="text-white text-4xl md:text-7xl font-black uppercase tracking-tighter leading-none mb-4">
+            I Walk In A <span class="text-[#D4AF37]">Rug,</span><br>
+            I Walk Out A <span class="text-[#F4CF6D]">Cupcake.</span>
+        </h1>
+        
+        <p class="text-[#D4AF37] font-cursive text-2xl md:text-4xl">
+            — Honestly, it's just magic.
+        </p>
+
+        <div class="mt-8 flex justify-center">
+            <div class="h-1 w-12 bg-[#D4AF37] rounded-full"></div>
+        </div>
+    </div>
+</section>
+
+<!--About Section-->
+<section class="relative w-full overflow-hidden bg-white">
+    <div class="flex flex-col md:flex-row items-stretch min-h-[600px]">
+        
+        <div class="w-full md:w-1/2 relative overflow-hidden h-[400px] md:h-auto">
+            <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&q=80&w=1200" 
+                 alt="Professional Grooming Session" 
+                 class="absolute inset-0 w-full h-full object-cover hover:scale-105 transition-transform duration-1000 ease-in-out">
+            
+            <div class="absolute inset-0 bg-gradient-to-t from-[#D4AF37]/20 to-transparent pointer-events-none"></div>
+        </div>
+
+        <div class="w-full md:w-1/2 flex items-center bg-white py-16 px-8 md:px-16 lg:px-24">
+            <div class="max-w-xl">
+                <p class="text-[#D4AF37] font-black uppercase tracking-[0.3em] text-[10px] mb-4">Our Heart & Soul</p>
+                <h2 class="text-4xl md:text-6xl font-black text-[#0A0A0A] leading-[1.1] mb-8 tracking-tighter">
+                    Care You Can <br>
+                    <span class="text-[#D4AF37]">Trust.</span>
+                </h2>
+                
+                <div class="space-y-6">
+                    <p class="text-[#0A0A0A]/80 text-lg md:text-xl font-medium leading-relaxed">
+                        Our pet grooming studio was created with one goal in mind: to give every pet the gentle, professional care they deserve.
+                    </p>
+                    
+                    <p class="text-[#0A0A0A]/60 text-base md:text-lg leading-relaxed">
+                        We know grooming is not just about appearance. It is about comfort, hygiene, and your pet’s overall wellbeing. That is why every session is handled with patience, skill, and genuine love for animals.
+                    </p>
+                </div>
+
+                <div class="mt-12">
+                    <a href="#services" class="inline-block border-2 border-[#0A0A0A] text-[#0A0A0A] font-black px-10 py-4 rounded-full uppercase tracking-widest text-xs transition-all duration-300 hover:-translate-y-2 hover:bg-[#0A0A0A] hover:text-white hover:shadow-xl active:scale-95">
+                        Our Services
+                    </a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!--Why Pet Owners Choose Us-->
+<section class="bg-white py-24 px-6 relative overflow-hidden">
+    
+    <div class="absolute -top-10 -right-10 text-[#D4AF37] opacity-10 rotate-12 transform scale-150 pointer-events-none">
+        <svg width="200" height="200" fill="currentColor" viewBox="0 0 256 256"><path d="M76,180a28,28,0,1,1,28-28A28,28,0,0,1,76,180Zm104,0a28,28,0,1,1,28-28A28,28,0,0,1,180,180ZM128,152a32,32,0,1,0-32-32A32,32,0,0,0,128,152ZM72,112a24,24,0,1,0-24-24A24,24,0,0,0,72,112Zm112,0a24,24,0,1,0-24-24A24,24,0,0,0,184,112Z"></path></svg>
+    </div>
+
+    <div class="max-w-7xl mx-auto relative z-10">
+        <div class="text-center mb-20">
+            <h2 class="text-5xl md:text-8xl font-black text-[#0A0A0A] tracking-tighter leading-none">
+                The <span class="text-[#D4AF37] inline-block transition-transform duration-300 hover:scale-125 hover:-rotate-6 cursor-pointer">Best Bits</span>
+            </h2>
+            <p class="mt-4 text-[#D4AF37] font-bold uppercase tracking-[0.4em] text-xs">Why your dog will love us</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            
+            <div class="group bg-[#F4CF6D]/20 p-10 rounded-[4rem] border-4 border-dashed border-[#D4AF37]/40 transition-all duration-500 hover:bg-white hover:border-solid hover:shadow-[20px_20px_0px_0px_rgba(212,175,55,1)] hover:-translate-y-2">
+                <span class="text-5xl block mb-6 transition-transform group-hover:scale-150 duration-500">🧘‍♂️</span>
+                <h3 class="text-2xl font-black text-[#0A0A0A] mb-3">Zen Vibes Only</h3>
+                <p class="text-[#0A0A0A]/70 font-medium leading-relaxed">A calm, pet-friendly space where stress goes for a long nap.</p>
+            </div>
+
+            <div class="group bg-[#0A0A0A] p-10 rounded-[4rem] transition-all duration-500 hover:bg-[#D4AF37] hover:-rotate-3 hover:scale-105 shadow-xl">
+                <span class="text-5xl block mb-6 animate-bounce">✂️</span>
+                <h3 class="text-2xl font-black text-white group-hover:text-black mb-3">Pro Snip-Snips</h3>
+                <p class="text-white/70 group-hover:text-black font-medium leading-relaxed">Experienced hands that speak fluent "Good Boy" and "Treat?"</p>
+            </div>
+
+            <div class="group bg-gray-50 p-10 rounded-[4rem] border-4 border-double border-gray-200 transition-all duration-500 hover:border-[#D4AF37] hover:rotate-3">
+                <span class="text-5xl block mb-6 group-hover:rotate-12 transition-transform">🧼</span>
+                <h3 class="text-2xl font-black text-[#0A0A0A] mb-3">The Good Stuff</h3>
+                <p class="text-[#0A0A0A]/70 font-medium leading-relaxed">Only safe, high-quality bubbles here. Absolutely no icky chemicals!</p>
+            </div>
+
+            <div class="group bg-[#D4AF37]/10 p-10 rounded-[4rem] flex flex-col items-center text-center transition-all duration-500 hover:bg-white hover:ring-4 hover:ring-[#D4AF37]">
+                <span class="text-5xl block mb-6 group-hover:animate-pulse">✨</span>
+                <h3 class="text-2xl font-black text-[#0A0A0A] mb-3">Squeaky Clean</h3>
+                <p class="text-[#0A0A0A]/70 font-medium leading-relaxed">Hygienic and well-equipped. It's so clean you'll want to move in.</p>
+            </div>
+
+            <div class="group lg:col-span-2 bg-gradient-to-r from-[#D4AF37] to-[#F4CF6D] p-10 rounded-[4rem] flex flex-col md:flex-row items-center gap-8 transition-all duration-700 hover:shadow-[0_30px_60px_-15px_rgba(212,175,55,0.5)]">
+                <div class="text-7xl group-hover:scale-125 transition-transform duration-500">👑</div>
+                <div class="text-center md:text-left">
+                    <h3 class="text-3xl font-black text-black mb-2">The Royal Treatment</h3>
+                    <p class="text-black/70 font-bold text-lg leading-relaxed italic">Personalized care for every pet's unique (and sometimes sassy) needs.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+        <!--Footer-->
+<footer class="relative bg-[#B8860B] py-16 px-6 overflow-hidden">
+    
+    <div class="absolute -top-4 -left-4 text-black/10 rotate-12 pointer-events-none">
+        <svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" fill="currentColor" viewBox="0 0 256 256">
+            <path d="M76,180a28,28,0,1,1,28-28A28,28,0,0,1,76,180Zm104,0a28,28,0,1,1,28-28A28,28,0,0,1,180,180ZM128,152a32,32,0,1,0-32-32A32,32,0,0,0,128,152ZM72,112a24,24,0,1,0-24-24A24,24,0,0,0,72,112Zm112,0a24,24,0,1,0-24-24A24,24,0,0,0,184,112Z"></path>
+        </svg>
+    </div>
+
+    <div class="absolute -bottom-6 -right-6 text-black/10 -rotate-12 pointer-events-none">
+        <svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" fill="currentColor" viewBox="0 0 256 256">
+            <path d="M76,180a28,28,0,1,1,28-28A28,28,0,0,1,76,180Zm104,0a28,28,0,1,1,28-28A28,28,0,0,1,180,180ZM128,152a32,32,0,1,0-32-32A32,32,0,0,0,128,152ZM72,112a24,24,0,1,0-24-24A24,24,0,0,0,72,112Zm112,0a24,24,0,1,0-24-24A24,24,0,0,0,184,112Z"></path>
+        </svg>
+    </div>
+
+    <div class="max-w-7xl mx-auto relative z-10">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-8">
+            
+            <div class="flex flex-col">
+                <h4 class="text-black font-black uppercase tracking-widest text-sm mb-6 border-b-2 border-black/20 pb-2 inline-block self-start">Quick Links</h4>
+                <ul class="space-y-3">
+                    <li><a href="index.html" class="text-black/80 hover:text-white transition-colors font-bold text-xs uppercase tracking-wider">Home</a></li>
+                    <li><a href="about.html" class="text-black/80 hover:text-white transition-colors font-bold text-xs uppercase tracking-wider">About Us</a></li>
+                    <li><a href="services.html" class="text-black/80 hover:text-white transition-colors font-bold text-xs uppercase tracking-wider">Our Services</a></li>
+                    <li><a href="gallery.html" class="text-black/80 hover:text-white transition-colors font-bold text-xs uppercase tracking-wider">Gallery</a></li>
+                    <li><a href="contacts.html" class="text-black/80 hover:text-white transition-colors font-bold text-xs uppercase tracking-wider">Contacts</a></li>
+                </ul>
+            </div>
+
+            <div class="flex flex-col">
+                <h4 class="text-black font-black uppercase tracking-widest text-sm mb-6 border-b-2 border-black/20 pb-2 inline-block self-start">Get In Touch</h4>
+                <div class="space-y-5">
+                    <div class="flex items-center gap-4 group cursor-pointer">
+                        <div class="bg-black p-2.5 rounded-xl text-[#B8860B] group-hover:bg-white group-hover:text-black transition-all duration-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 256 256"><path d="M222.37,158.46l-47.11-21.11-.13-.06a16,16,0,0,0-15.17,1.4,8.12,8.12,0,0,0-.75.56L143.16,155.4c-15.42-8.8-31.36-24.74-40.16-40.16l16.15-16.05a8.12,8.12,0,0,0,.56-.75,16,16,0,0,0,1.4-15.17l-.06-.13L99.89,36.13A16,16,0,0,0,82.05,26.48L40.73,34.9a16,16,0,0,0-12.8,15.65C28.52,152.09,103.91,227.48,205.45,228a16,16,0,0,0,15.65-12.8l8.42-41.32A16,16,0,0,0,222.37,158.46Z"></path></svg>
+                        </div>
+                        <span class="text-black font-bold text-sm">+1 (555) GOLDEN-PAWS</span>
+                    </div>
+                    <div class="flex items-center gap-4 group cursor-pointer">
+                        <div class="bg-black p-2.5 rounded-xl text-[#B8860B] group-hover:bg-white group-hover:text-black transition-all duration-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 256 256"><path d="M224,48H32a16,16,0,0,0-16,16V192a16,16,0,0,0,16,16H224a16,16,0,0,0,16-16V64A16,16,0,0,0,224,48Zm-8,144H40V80l80,56,80-56V192Z"></path></svg>
+                        </div>
+                        <span class="text-black font-bold text-sm lowercase">hello@goldenpaws.com</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex flex-col">
+                <h4 class="text-black font-black uppercase tracking-widest text-sm mb-6 border-b-2 border-black/20 pb-2 inline-block self-start">Follow The Pack</h4>
+                <div class="flex gap-4 mb-10">
+                    <a href="https://www.facebook.com/goldenpawsboutique" class="w-12 h-12 bg-black text-[#B8860B] rounded-2xl flex items-center justify-center hover:bg-white hover:text-black hover:-translate-y-2 transition-all duration-300 shadow-xl shadow-black/10">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 256 256"><path d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160ZM172,32H84A52.06,52.06,0,0,0,32,84v88a52.06,52.06,0,0,0,52,52h88a52.06,52.06,0,0,0,52-52V84A52.06,52.06,0,0,0,172,32Zm36,140a36,36,0,0,1-36,36H84a36,36,0,0,1-36-36V84A36,36,0,0,1,84,48h88a36,36,0,0,1,36,36ZM192,72a12,12,0,1,1-12-12A12,12,0,0,1,192,72Z"></path></svg>
+                    </a>
+                    <a href="https://www.instagram.com/goldenpawsboutique" class="w-12 h-12 bg-black text-[#B8860B] rounded-2xl flex items-center justify-center hover:bg-white hover:text-black hover:-translate-y-2 transition-all duration-300 shadow-xl shadow-black/10">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 256 256"><path d="M232,128a104,104,0,1,0-120.15,102.75.82.82,0,0,1-.15.1c-.55.22-1.11.43-1.68.62s-1.14.36-1.72.53-1.16.32-1.75.45c-.5.11-1,.22-1.52.32s-1,.18-1.56.26c-.53.07-1.07.13-1.61.18-.38,0-.76.07-1.14.1s-.82,0-1.23.05c-.37,0-.74,0-1.11,0H96a8,8,0,0,1-8-8V144H72a8,8,0,0,1-8-8V112a8,8,0,0,1,8-8H88V88a40,40,0,0,1,40-40h32a8,8,0,0,1,8,8v24a8,8,0,0,1-8,8H136a8,8,0,0,0-8,8v16h24a8,8,0,0,1,7.5,10.7l-8,24A8,8,0,0,1,144,144H128v78.4a104,104,0,0,0,104-104.4Z"></path></svg>
+                    </a>
+                </div>
+                <p class="text-black/40 text-[10px] font-black uppercase mt-auto">© 2026 Golden Paws Boutique. All Woofs Reserved.</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            // Change icon from hamburger to X would go here
+        });
+
+        // Close menu when a link is clicked
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+
+</body>
+</html>
